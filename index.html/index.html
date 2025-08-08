@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>কাপড়ের দোকান — Mahadevi Dresses</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- আপনি চাইলে Google Font ব্যবহার করতে পারেন -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <h1><span class="logo-accent">Mahadevi</span> Dresses</h1>
+        <p class="tag">Matching Centre</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">হোম</a>
+        <a href="#products">প্রোডাক্ট</a>
+        <a href="#about">আমাদের কথা</a>
+        <a href="#contact">কন্টাক্ট</a>
+      </nav>
+      <button class="cta">ক্রয় করুন</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2 class="gradient-heading">শিল্পীসুলভ ডিজাইন, মনোপলক মান</h2>
+          <p>নতুন কালেকশন — সিল্ক, কটন, এবং আনস্টিচড সিলেকশন।  Quality kapor paben</p>
+          <div class="hero-actions">
+            <a class="btn" href="#products">দেেখুন সংগ্রহ</a>
+            <a class="btn btn-outline" href="#contact">যোগাযোগ</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="image/kolkata.jpg"  alt="Saree collimage">
+        </div>"
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products section">
+      <div class="container">
+        <h3 class="gradient-heading">জনপ্রিয় পণ্যসমূহ</h3>
+        <div class="grid products-grid">
+          <article class="product-card">
+            <img src="image/sari.jpg" alt="product">
+            <h4>সিল্ক সাড়ি</h4>
+            <p class="price">₹1,799</p>
+            <button class="small-btn">বিস্তারিত</button>
+          </article>
+          <article class="product-card">
+            <img src="image/saloarkaamij.jpg" alt="product">
+            <h4>কটন সালোয়ার কামিজ</h4>
+            <p class="price">₹999</p>
+            <button class="small-btn">বিস্তারিত</button>
+          </article>
+          <article class="product-card">
+            <img src="image/matchingset.jpg" alt="product">
+            <h4>ম্যাচিং সেট</h4>
+            <p class="price">₹1,299</p>
+            <button class="small-btn">বিস্তারিত</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section">
+      <div class="container about-inner">
+        <div>
+          <h3 class="gradient-heading">আমাদের সম্পর্কে</h3>
+          <p>Mahadevi Dresses — এর ১০ বছরেরও বেশি অভিজ্ঞতা। মানসম্পন্ন কাপড় ও গ্রাহকসেবা আমাদের প্রথম অগ্রাধিকার।</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <h4>১০+</h4>
+            <p>বছর অভিজ্ঞতা</p>
+          </div>
+          <div class="stat">
+            <h4>৫০০+</h4>
+            <p>সন্তুষ্ট গ্রাহক</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <h3 class="gradient-heading">যোগাযোগ করুন</h3>
+        <p>Gobinda Sarkar; Address: Nazirhat,COOCHBEHAR;pin-736134</p>
+        <p>ফোন: +91 7872946587</p>
+        <form class="contact-form">
+          <input type="text" placeholder="নাম" required>
+          <input type="email" placeholder="ইমেইল" required>
+          <textarea placeholder="আপনার বার্তা" rows="4" required></textarea>
+          <button class="btn">পাঠান</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mahadevi Dresses — All rights reserved.</p>
+      <p>Follow us on: <a href="#">Facebook</a> | <a href="#">Instagram</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // ছোট জাভাস্ক্রিপ্ট: বর্তমান বছর দেখাবো
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
